@@ -74,6 +74,7 @@ Example Question Format:
 
 ## 📸 Screenshots
 (Add screenshots or demo GIFs of your app here)
+![Quiz App Thumbnail](https://github.com/user-attachments/assets/fcc54a03-e20d-48b8-9d8f-e52b4c1f0ee1)
 
 ---
 
